@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:46:52.597Z",
+  "updatedAt": "2026-12-18T16:25:44.338Z",
   "sources": [
     {
       "platform": "ashby",
@@ -7,7 +7,7 @@
       "company": "0g",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -15,7 +15,7 @@
       "company": "0x",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -23,7 +23,7 @@
       "company": "10xteam",
       "status": "active",
       "jobCount": 134,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -31,15 +31,15 @@
       "company": "115ventures",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "1bios",
       "company": "1bios",
       "status": "active",
-      "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 4,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -47,23 +47,23 @@
       "company": "1five",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "1mind",
       "company": "1mind",
       "status": "active",
-      "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 8,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "1password",
       "company": "1Password",
       "status": "active",
-      "jobCount": 61,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 60,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -71,15 +71,15 @@
       "company": "1st Formations",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "1x",
       "company": "1x",
       "status": "active",
-      "jobCount": 137,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 139,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -87,7 +87,7 @@
       "company": "2ndwave",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -95,7 +95,7 @@
       "company": "3e",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -103,15 +103,15 @@
       "company": "3imembers",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "42dot",
       "company": "42dot",
       "status": "active",
-      "jobCount": 125,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 126,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -119,7 +119,7 @@
       "company": "5bluesoftware",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -127,7 +127,7 @@
       "company": "80000hours",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -135,23 +135,23 @@
       "company": "805title",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "829studios",
       "company": "829studios",
       "status": "active",
-      "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 21,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "8fleet-inc",
       "company": "8fleet-inc",
       "status": "active",
-      "jobCount": 16,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 18,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -159,31 +159,31 @@
       "company": "8returns",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "8vc",
       "company": "8vc",
       "status": "active",
-      "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 5,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "9-mothers",
       "company": "9-mothers",
       "status": "active",
-      "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 8,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "9fin",
       "company": "9fin",
       "status": "active",
-      "jobCount": 33,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 35,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -191,7 +191,7 @@
       "company": "a-place-for-mom",
       "status": "active",
       "jobCount": 34,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -199,7 +199,7 @@
       "company": "a-team",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -207,15 +207,15 @@
       "company": "A1 Garage Door Service",
       "status": "active",
       "jobCount": 36,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "a16z-new-media",
       "company": "a16z-new-media",
       "status": "active",
-      "jobCount": 14,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 13,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -224,7 +224,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "a37: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -232,7 +232,7 @@
       "company": "aacigroup",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -240,15 +240,15 @@
       "company": "Aaron-School",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "aaru",
       "company": "aaru",
       "status": "active",
-      "jobCount": 37,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 38,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -256,15 +256,15 @@
       "company": "abacum",
       "status": "active",
       "jobCount": 17,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "abby-care",
       "company": "abby-care",
       "status": "active",
-      "jobCount": 33,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 35,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -272,7 +272,7 @@
       "company": "Abode Money",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -280,7 +280,7 @@
       "company": "aboon",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -288,23 +288,23 @@
       "company": "abound",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "abridge",
       "company": "abridge",
       "status": "active",
-      "jobCount": 35,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 36,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "absci",
       "company": "absci",
       "status": "active",
-      "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 6,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -312,7 +312,7 @@
       "company": "absentia-labs",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -320,7 +320,7 @@
       "company": "absorblms",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -328,7 +328,7 @@
       "company": "abundant",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -337,7 +337,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "Accelevents: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -345,7 +345,7 @@
       "company": "access",
       "status": "active",
       "jobCount": 18,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -353,15 +353,15 @@
       "company": "Accord",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "accurx",
       "company": "accurx",
       "status": "active",
-      "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 10,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -369,7 +369,7 @@
       "company": "acd",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -378,7 +378,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "ace-1-media: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -386,7 +386,7 @@
       "company": "achilleshr",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -394,7 +394,7 @@
       "company": "achira",
       "status": "active",
       "jobCount": 10,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -402,7 +402,7 @@
       "company": "acorns",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -410,7 +410,7 @@
       "company": "acquird",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -418,7 +418,7 @@
       "company": "acquisition",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -426,7 +426,7 @@
       "company": "act-security",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -434,7 +434,7 @@
       "company": "activesite",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -442,7 +442,7 @@
       "company": "adapt",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -450,7 +450,7 @@
       "company": "adaption",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -458,7 +458,7 @@
       "company": "adaptive",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -466,7 +466,7 @@
       "company": "adaptive-innovations",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -475,15 +475,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "adaptive-ml: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "adaptivesecurity",
       "company": "adaptivesecurity",
       "status": "active",
-      "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 12,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -491,7 +491,7 @@
       "company": "adapty-io",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -499,7 +499,7 @@
       "company": "adaptyv",
       "status": "active",
       "jobCount": 44,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -507,7 +507,7 @@
       "company": "adclear",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -515,7 +515,7 @@
       "company": "addi",
       "status": "active",
       "jobCount": 25,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -523,7 +523,7 @@
       "company": "additiveai",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -531,7 +531,7 @@
       "company": "adelphi-ai",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -539,7 +539,7 @@
       "company": "adexis",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -547,7 +547,7 @@
       "company": "adjoe",
       "status": "active",
       "jobCount": 44,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -555,7 +555,7 @@
       "company": "adonis",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -563,7 +563,7 @@
       "company": "adthena",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -571,7 +571,7 @@
       "company": "aduro-advisors",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -579,7 +579,7 @@
       "company": "advanced-systems-group",
       "status": "active",
       "jobCount": 29,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -587,7 +587,7 @@
       "company": "aerovect",
       "status": "active",
       "jobCount": 44,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -595,7 +595,7 @@
       "company": "aerovy",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -603,7 +603,7 @@
       "company": "aescape",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -611,15 +611,15 @@
       "company": "afference",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "AfterQuery",
       "company": "AfterQuery",
       "status": "active",
-      "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 41,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -627,7 +627,7 @@
       "company": "agavegames",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -635,7 +635,7 @@
       "company": "Agent",
       "status": "active",
       "jobCount": 21,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -643,7 +643,7 @@
       "company": "agentio",
       "status": "active",
       "jobCount": 33,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -651,7 +651,7 @@
       "company": "agentis-capital-advisors",
       "status": "active",
       "jobCount": 31,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -659,7 +659,7 @@
       "company": "agentmail",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -667,7 +667,7 @@
       "company": "agi-inc",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -675,7 +675,7 @@
       "company": "agiholdings",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -684,7 +684,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "agreena: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -692,7 +692,7 @@
       "company": "aibidia",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -700,7 +700,7 @@
       "company": "aida",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -708,7 +708,7 @@
       "company": "aidkit",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -716,7 +716,7 @@
       "company": "aim",
       "status": "active",
       "jobCount": 22,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -724,7 +724,7 @@
       "company": "aim-solutions",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -732,7 +732,7 @@
       "company": "aim4hire",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -740,7 +740,7 @@
       "company": "AION Biosciences",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -748,7 +748,7 @@
       "company": "aios",
       "status": "active",
       "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -756,7 +756,7 @@
       "company": "aiprise",
       "status": "active",
       "jobCount": 16,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -764,7 +764,7 @@
       "company": "airapps",
       "status": "active",
       "jobCount": 96,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -772,7 +772,7 @@
       "company": "airbound",
       "status": "active",
       "jobCount": 21,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -780,15 +780,15 @@
       "company": "airbyte",
       "status": "active",
       "jobCount": 10,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "airgarage",
       "company": "airgarage",
       "status": "active",
-      "jobCount": 29,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 27,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -796,7 +796,7 @@
       "company": "airops",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -804,15 +804,15 @@
       "company": "airtasker",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "airwallex",
       "company": "Airwallex",
       "status": "active",
-      "jobCount": 530,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 523,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -820,15 +820,15 @@
       "company": "aiwyn",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "alan",
       "company": "alan",
       "status": "active",
-      "jobCount": 124,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 122,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -836,7 +836,7 @@
       "company": "alchemy",
       "status": "active",
       "jobCount": 14,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -844,7 +844,7 @@
       "company": "alembic",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -852,7 +852,7 @@
       "company": "aleph",
       "status": "active",
       "jobCount": 22,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -860,7 +860,7 @@
       "company": "algo1",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -868,7 +868,7 @@
       "company": "allarahealth",
       "status": "active",
       "jobCount": 413,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -876,7 +876,7 @@
       "company": "allen-control-systems",
       "status": "active",
       "jobCount": 17,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -884,7 +884,7 @@
       "company": "alleviatehealth",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -892,7 +892,7 @@
       "company": "allium",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -900,7 +900,7 @@
       "company": "allocate",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -908,7 +908,7 @@
       "company": "alloyriver",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -916,7 +916,7 @@
       "company": "allspice",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -924,7 +924,7 @@
       "company": "allwyn-corp",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -932,7 +932,7 @@
       "company": "almetra",
       "status": "active",
       "jobCount": 20,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -940,15 +940,15 @@
       "company": "alt",
       "status": "active",
       "jobCount": 22,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
       "board": "alta-ares",
       "company": "alta-ares",
       "status": "active",
-      "jobCount": 50,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 49,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -956,7 +956,7 @@
       "company": "altimate",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -964,23 +964,23 @@
       "company": "altura",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
       "board": "ambiencehealthcare",
       "company": "ambiencehealthcare",
       "status": "active",
-      "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 18,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
       "board": "amboss",
       "company": "amboss",
       "status": "active",
-      "jobCount": 12,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 11,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "ashby",
@@ -1331,8 +1331,8 @@
       "board": "astronomer",
       "company": "Astronomer",
       "status": "active",
-      "jobCount": 20,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 17,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1340,7 +1340,7 @@
       "company": "Attio",
       "status": "active",
       "jobCount": 23,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1348,7 +1348,7 @@
       "company": "Benchling",
       "status": "active",
       "jobCount": 57,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1356,7 +1356,7 @@
       "company": "Brightwheel",
       "status": "active",
       "jobCount": 18,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1365,7 +1365,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "browserbase: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1373,7 +1373,7 @@
       "company": "Cartesia",
       "status": "active",
       "jobCount": 23,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1381,7 +1381,7 @@
       "company": "ClassDojo",
       "status": "active",
       "jobCount": 12,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1404,16 +1404,16 @@
       "board": "cognition",
       "company": "Cognition",
       "status": "active",
-      "jobCount": 176,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 182,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "cohere",
       "company": "Cohere",
       "status": "active",
-      "jobCount": 128,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 131,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1422,7 +1422,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "commonroom: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1430,7 +1430,7 @@
       "company": "Confluent",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1439,15 +1439,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "cursor: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "decagon",
       "company": "Decagon",
       "status": "active",
-      "jobCount": 90,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 89,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1455,7 +1455,7 @@
       "company": "Deel",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1463,15 +1463,15 @@
       "company": "Deepgram",
       "status": "active",
       "jobCount": 38,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "elevenlabs",
       "company": "ElevenLabs",
       "status": "active",
-      "jobCount": 90,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 92,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1486,8 +1486,8 @@
       "board": "formenergy",
       "company": "Form Energy",
       "status": "active",
-      "jobCount": 175,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 173,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1495,23 +1495,23 @@
       "company": "Guild",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "handshake",
       "company": "Handshake",
       "status": "active",
-      "jobCount": 74,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 73,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "harvey",
       "company": "Harvey",
       "status": "active",
-      "jobCount": 321,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 319,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1519,15 +1519,15 @@
       "company": "Hightouch",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "langchain",
       "company": "LangChain",
       "status": "active",
-      "jobCount": 107,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 102,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1535,7 +1535,7 @@
       "company": "Linear",
       "status": "active",
       "jobCount": 32,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1550,8 +1550,8 @@
       "board": "mercor",
       "company": "Mercor",
       "status": "active",
-      "jobCount": 94,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 95,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1559,7 +1559,7 @@
       "company": "Modal",
       "status": "active",
       "jobCount": 65,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1567,31 +1567,31 @@
       "company": "Neon",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "notion",
       "company": "Notion",
       "status": "active",
-      "jobCount": 171,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 172,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "onebrief",
       "company": "Onebrief",
       "status": "active",
-      "jobCount": 47,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 54,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "openai",
       "company": "OpenAI",
       "status": "active",
-      "jobCount": 894,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 900,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1607,8 +1607,8 @@
       "board": "perplexity",
       "company": "Perplexity",
       "status": "active",
-      "jobCount": 146,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 152,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1616,7 +1616,7 @@
       "company": "Pinecone",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1624,7 +1624,7 @@
       "company": "Plaid",
       "status": "active",
       "jobCount": 133,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1632,15 +1632,15 @@
       "company": "Poolside",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "prefect",
       "company": "Prefect",
       "status": "active",
-      "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 3,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1648,7 +1648,7 @@
       "company": "Railway",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1656,7 +1656,7 @@
       "company": "Ramp",
       "status": "active",
       "jobCount": 184,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1664,7 +1664,7 @@
       "company": "Reflection AI",
       "status": "active",
       "jobCount": 41,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1672,15 +1672,15 @@
       "company": "Render",
       "status": "active",
       "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "replit",
       "company": "Replit",
       "status": "active",
-      "jobCount": 34,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 33,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1696,23 +1696,23 @@
       "company": "Runway",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "saronic",
       "company": "Saronic",
       "status": "active",
-      "jobCount": 321,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 322,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "sierra",
       "company": "Sierra",
       "status": "active",
-      "jobCount": 198,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 195,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1720,23 +1720,23 @@
       "company": "Supabase",
       "status": "active",
       "jobCount": 81,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "synthesia",
       "company": "Synthesia",
       "status": "active",
-      "jobCount": 15,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 11,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "watershed",
       "company": "Watershed",
       "status": "active",
-      "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 39,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1744,7 +1744,7 @@
       "company": "Wealthsimple",
       "status": "active",
       "jobCount": 20,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
@@ -1752,31 +1752,31 @@
       "company": "Writer",
       "status": "active",
       "jobCount": 50,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "ashby",
       "board": "zapier",
       "company": "Zapier",
       "status": "active",
-      "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 1,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "affirm",
       "company": "Affirm",
       "status": "active",
-      "jobCount": 217,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 214,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "airbnb",
       "company": "Airbnb",
       "status": "active",
-      "jobCount": 179,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 182,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1784,7 +1784,7 @@
       "company": "Airtable",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1793,15 +1793,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "amplitude: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "andurilindustries",
       "company": "Anduril Industries",
       "status": "active",
-      "jobCount": 2626,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 2633,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1809,7 +1809,7 @@
       "company": "Anthropic",
       "status": "active",
       "jobCount": 720,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1818,23 +1818,23 @@
       "status": "failed",
       "jobCount": 0,
       "error": "appliedintuition: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "asana",
       "company": "Asana",
       "status": "active",
-      "jobCount": 117,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 116,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "astranis",
       "company": "Astranis",
       "status": "active",
-      "jobCount": 160,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 148,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1843,7 +1843,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "aurorainnovation: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1851,7 +1851,7 @@
       "company": "Bird",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1859,31 +1859,31 @@
       "company": "BitGo",
       "status": "active",
       "jobCount": 50,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "block",
       "company": "Block",
       "status": "active",
-      "jobCount": 174,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 171,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "boxinc",
       "company": "Box",
       "status": "active",
-      "jobCount": 130,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 135,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "braze",
       "company": "Braze",
       "status": "active",
-      "jobCount": 401,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 388,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1891,7 +1891,7 @@
       "company": "Brex",
       "status": "active",
       "jobCount": 274,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1899,15 +1899,15 @@
       "company": "Calendly",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "calm",
       "company": "Calm.com",
       "status": "active",
-      "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 2,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1915,47 +1915,47 @@
       "company": "Canonical",
       "status": "active",
       "jobCount": 320,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "chargepoint",
       "company": "ChargePoint",
       "status": "active",
-      "jobCount": 38,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 35,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "checkr",
       "company": "Checkr",
       "status": "active",
-      "jobCount": 34,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 32,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "chime",
       "company": "Chime Financial, Inc",
       "status": "active",
-      "jobCount": 77,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 76,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "circleci",
       "company": "CircleCI",
       "status": "active",
-      "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 18,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "cloudflare",
       "company": "Cloudflare",
       "status": "active",
-      "jobCount": 555,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 560,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1963,7 +1963,7 @@
       "company": "Cockroach Labs",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -1971,31 +1971,31 @@
       "company": "Collective Health",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "coursera",
-      "company": "Coursera",
-      "status": "active",
-      "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "company": null,
+      "status": "empty",
+      "jobCount": 0,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "databricks",
       "company": "Databricks",
       "status": "active",
-      "jobCount": 773,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 751,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "datadog",
       "company": "Datadog",
       "status": "active",
-      "jobCount": 403,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 394,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2003,15 +2003,15 @@
       "company": "Descript",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "discord",
       "company": "Discord",
       "status": "active",
-      "jobCount": 25,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 23,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2020,7 +2020,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "doctolib: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2028,95 +2028,95 @@
       "company": "DoorDash USA",
       "status": "active",
       "jobCount": 403,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "dropbox",
       "company": "Dropbox",
       "status": "active",
-      "jobCount": 83,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 84,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "duolingo",
       "company": "Duolingo",
       "status": "active",
-      "jobCount": 59,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 60,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "elastic",
       "company": "Elastic",
       "status": "active",
-      "jobCount": 309,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 315,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "faire",
       "company": "Faire",
       "status": "active",
-      "jobCount": 69,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 64,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "fanduel",
       "company": "FanDuel",
       "status": "active",
-      "jobCount": 111,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 110,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "fastly",
       "company": "Fastly",
       "status": "active",
-      "jobCount": 50,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 48,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "figma",
       "company": "Figma",
       "status": "active",
-      "jobCount": 157,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 156,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "flatironhealth",
       "company": "Flatiron Health",
       "status": "active",
-      "jobCount": 24,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 29,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "flexport",
       "company": "Flexport",
       "status": "active",
-      "jobCount": 229,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 228,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "formlabs",
       "company": "Formlabs",
       "status": "active",
-      "jobCount": 275,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 282,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "freenome",
       "company": "Freenome",
       "status": "active",
-      "jobCount": 26,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 28,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2124,15 +2124,15 @@
       "company": "Gemini",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "gitlab",
       "company": "GitLab",
       "status": "active",
-      "jobCount": 237,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 227,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2140,23 +2140,23 @@
       "company": "Glossier",
       "status": "active",
       "jobCount": 10,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "gomotive",
       "company": "Motive",
       "status": "active",
-      "jobCount": 178,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 182,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "greenhouse",
       "company": "Greenhouse",
       "status": "active",
-      "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 20,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2165,7 +2165,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "growtherapy: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2173,15 +2173,15 @@
       "company": "Guild",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "gusto",
       "company": "Gusto, Inc.",
       "status": "active",
-      "jobCount": 88,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 79,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2190,7 +2190,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "headway: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2198,7 +2198,7 @@
       "company": "HelloFresh",
       "status": "active",
       "jobCount": 343,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2206,7 +2206,7 @@
       "company": "Honor",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2215,39 +2215,39 @@
       "status": "failed",
       "jobCount": 0,
       "error": "instabase: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "instacart",
       "company": "Instacart",
       "status": "active",
-      "jobCount": 101,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 89,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "instawork",
       "company": "Instawork",
       "status": "active",
-      "jobCount": 51,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 50,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "intercom",
       "company": "Fin",
       "status": "active",
-      "jobCount": 152,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 155,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "jfrog",
       "company": "JFrog",
       "status": "active",
-      "jobCount": 84,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 85,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2255,7 +2255,7 @@
       "company": "Khan Academy",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2263,7 +2263,7 @@
       "company": "Komodo Health",
       "status": "active",
       "jobCount": 17,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2271,7 +2271,7 @@
       "company": "Labelbox",
       "status": "active",
       "jobCount": 15,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2279,31 +2279,31 @@
       "company": "LaunchDarkly",
       "status": "active",
       "jobCount": 31,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "life360",
       "company": "Life360",
       "status": "active",
-      "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 38,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "lucidmotors",
       "company": "Lucid Motors",
       "status": "active",
-      "jobCount": 610,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 608,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "lyft",
       "company": "Lyft",
       "status": "active",
-      "jobCount": 145,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 147,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2312,15 +2312,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "marqeta: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "mavenclinic",
       "company": "Maven Clinic",
       "status": "active",
-      "jobCount": 30,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 32,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2328,15 +2328,15 @@
       "company": "May Mobility",
       "status": "active",
       "jobCount": 36,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "mercury",
       "company": "Mercury",
       "status": "active",
-      "jobCount": 64,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 62,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2344,23 +2344,23 @@
       "company": "Mixpanel",
       "status": "active",
       "jobCount": 37,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "modernhealth",
       "company": "Modern Health",
       "status": "active",
-      "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 5,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "mongodb",
       "company": "MongoDB",
       "status": "active",
-      "jobCount": 451,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 452,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2368,23 +2368,23 @@
       "company": "Motional",
       "status": "active",
       "jobCount": 66,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "natera",
       "company": "Natera",
       "status": "active",
-      "jobCount": 202,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 201,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "newrelic",
       "company": "New Relic",
       "status": "active",
-      "jobCount": 42,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 39,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2392,47 +2392,47 @@
       "company": "Newsela",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "nextdoor",
       "company": "Nextdoor",
       "status": "active",
-      "jobCount": 26,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 27,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "nuro",
       "company": "Nuro",
       "status": "active",
-      "jobCount": 90,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 89,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "okta",
       "company": "Okta",
       "status": "active",
-      "jobCount": 335,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 334,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "omadahealth",
       "company": "Omada Health",
       "status": "active",
-      "jobCount": 28,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 29,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "oscar",
       "company": "Oscar Health",
       "status": "active",
-      "jobCount": 165,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 170,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2441,7 +2441,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "outschool: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2449,7 +2449,7 @@
       "company": "PathAI",
       "status": "active",
       "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2457,31 +2457,31 @@
       "company": "Peloton",
       "status": "active",
       "jobCount": 49,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "pendo",
       "company": "Pendo",
       "status": "active",
-      "jobCount": 20,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 19,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "pinterest",
       "company": "Pinterest",
       "status": "active",
-      "jobCount": 133,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 131,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "planetlabs",
       "company": "Planet",
       "status": "active",
-      "jobCount": 121,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 133,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2489,7 +2489,7 @@
       "company": "PlanetScale",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2498,7 +2498,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "postman: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2506,39 +2506,39 @@
       "company": "project44",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "recordedfuture",
       "company": "Recorded Future",
       "status": "active",
-      "jobCount": 55,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 54,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "reddit",
       "company": "Reddit",
       "status": "active",
-      "jobCount": 180,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 175,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "redwoodmaterials",
       "company": "Redwood Materials",
       "status": "active",
-      "jobCount": 91,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 90,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "relativity",
       "company": "Relativity Space",
       "status": "active",
-      "jobCount": 354,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 349,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2546,23 +2546,23 @@
       "company": null,
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "renttherunway",
       "company": "Rent the Runway",
       "status": "active",
-      "jobCount": 27,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 26,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "ripple",
       "company": "Ripple ",
       "status": "active",
-      "jobCount": 98,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 99,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2570,47 +2570,47 @@
       "company": "Robinhood",
       "status": "active",
       "jobCount": 214,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "roblox",
       "company": "Roblox",
       "status": "active",
-      "jobCount": 254,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 253,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "rocketlab",
       "company": "Rocket Lab Corporation",
       "status": "active",
-      "jobCount": 566,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 561,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "rubrik",
       "company": "Rubrik Job Board",
       "status": "active",
-      "jobCount": 236,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 234,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "samsara",
       "company": "Samsara",
       "status": "active",
-      "jobCount": 303,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 308,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "scaleai",
       "company": "Scale AI",
       "status": "active",
-      "jobCount": 161,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 153,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2618,15 +2618,15 @@
       "company": "Sendbird",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "shopmonkey",
       "company": "Shopmonkey",
       "status": "active",
-      "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 4,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2635,15 +2635,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "skyscanner: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "smartsheet",
       "company": "Smartsheet",
       "status": "active",
-      "jobCount": 79,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 78,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2651,31 +2651,31 @@
       "company": "Snorkel AI",
       "status": "active",
       "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "sofi",
       "company": "SoFi",
       "status": "active",
-      "jobCount": 64,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 67,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "spacex",
       "company": "SpaceX",
       "status": "active",
-      "jobCount": 3568,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 3577,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "starburst",
       "company": "Starburst",
       "status": "active",
-      "jobCount": 32,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 31,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2683,23 +2683,23 @@
       "company": "StockX",
       "status": "active",
       "jobCount": 18,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "stripe",
       "company": "Stripe",
       "status": "active",
-      "jobCount": 738,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 740,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "sweetgreen",
       "company": " sweetgreen",
       "status": "active",
-      "jobCount": 62,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 60,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2707,15 +2707,15 @@
       "company": "Taskrabbit",
       "status": "active",
       "jobCount": 17,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "thetradedesk",
       "company": "The Trade Desk",
       "status": "active",
-      "jobCount": 152,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 153,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2724,23 +2724,23 @@
       "status": "failed",
       "jobCount": 0,
       "error": "thirtymadison: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "thrivemarket",
       "company": "Thrive Market",
       "status": "active",
-      "jobCount": 21,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 22,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "toast",
       "company": "Toast",
       "status": "active",
-      "jobCount": 302,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 297,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2749,31 +2749,31 @@
       "status": "failed",
       "jobCount": 0,
       "error": "transcarent: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "tripactions",
       "company": "Navan",
       "status": "active",
-      "jobCount": 224,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 229,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "twilio",
       "company": "Twilio",
       "status": "active",
-      "jobCount": 105,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 108,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "twitch",
       "company": "Twitch",
       "status": "active",
-      "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 41,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2781,7 +2781,7 @@
       "company": "Udacity",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2790,7 +2790,7 @@
       "status": "failed",
       "jobCount": 0,
       "error": "udemy: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2798,15 +2798,15 @@
       "company": "Verkada",
       "status": "active",
       "jobCount": 360,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "waymo",
       "company": "Waymo",
       "status": "active",
-      "jobCount": 323,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 321,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2814,15 +2814,15 @@
       "company": null,
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "wizinc",
       "company": "Wiz, Inc.",
       "status": "active",
-      "jobCount": 84,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 85,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2830,7 +2830,7 @@
       "company": "Workato",
       "status": "active",
       "jobCount": 37,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
@@ -2838,15 +2838,15 @@
       "company": "ZenBusiness Inc.",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "greenhouse",
       "board": "ziprecruiter",
       "company": "ZipRecruiter",
       "status": "active",
-      "jobCount": 47,
-      "lastFetchedAt": "2026-12-17T16:46:52.596Z"
+      "jobCount": 48,
+      "lastFetchedAt": "2026-12-18T16:25:44.337Z"
     },
     {
       "platform": "lever",
@@ -2854,7 +2854,7 @@
       "company": "Basis",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2862,31 +2862,32 @@
       "company": "CTI",
       "status": "active",
       "jobCount": 33,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
       "board": "dnb",
       "company": "Dun & Bradstreet",
       "status": "active",
-      "jobCount": 80,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 77,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
       "board": "fieldnation",
       "company": "Field Nation",
-      "status": "active",
-      "jobCount": 19,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "status": "failed",
+      "jobCount": 0,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z",
+      "error": "The operation was aborted due to timeout"
     },
     {
       "platform": "lever",
       "board": "Flex",
       "company": "Flex",
       "status": "active",
-      "jobCount": 32,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 31,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2894,15 +2895,15 @@
       "company": "HappyCo",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
       "board": "palantir",
       "company": "Palantir",
       "status": "active",
-      "jobCount": 313,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 312,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2910,15 +2911,15 @@
       "company": "Patch My PC",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
       "board": "pattern",
       "company": "Pattern",
       "status": "active",
-      "jobCount": 76,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 77,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2926,7 +2927,7 @@
       "company": "Spotify",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2934,7 +2935,7 @@
       "company": "Supermove",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2942,7 +2943,7 @@
       "company": "Toku",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
@@ -2951,15 +2952,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "whoop: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "lever",
       "board": "zoox",
       "company": "Zoox",
       "status": "active",
-      "jobCount": 270,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 274,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -2968,15 +2969,15 @@
       "status": "failed",
       "jobCount": 0,
       "error": "1x: 404",
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
       "board": "asmpthk",
       "company": "ASMPT",
       "status": "active",
-      "jobCount": 12,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 11,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -2984,7 +2985,7 @@
       "company": "Community Tech Alliance",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -2992,7 +2993,7 @@
       "company": "Great Minds",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -3000,7 +3001,7 @@
       "company": "David Joseph & Company",
       "status": "active",
       "jobCount": 18,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -3008,7 +3009,7 @@
       "company": "Sahl",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -3016,7 +3017,7 @@
       "company": "Technica Engineering GmbH",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "recruitee",
@@ -3024,7 +3025,7 @@
       "company": "xneelo",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3032,7 +3033,7 @@
       "company": "10x Value Partners GmbH",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3040,7 +3041,7 @@
       "company": "1Huddle",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3048,7 +3049,7 @@
       "company": "1perTInent inc",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3056,7 +3057,7 @@
       "company": "2N TELEKOMUNIKACE a.s.",
       "status": "active",
       "jobCount": 10,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3064,7 +3065,7 @@
       "company": "2Talent-MijnNieuweCarrière",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3072,7 +3073,7 @@
       "company": "336 Express LLC",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3080,7 +3081,7 @@
       "company": "3H Partners",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3088,7 +3089,7 @@
       "company": "A2 Design",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3096,7 +3097,7 @@
       "company": "Abano Healthcare",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3104,7 +3105,7 @@
       "company": "AbbVie",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3112,15 +3113,15 @@
       "company": "Abercrombie and Fitch Co.",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "abhibus",
       "company": "AbhiBus",
       "status": "active",
-      "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 3,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3128,7 +3129,7 @@
       "company": "ABInBev",
       "status": "active",
       "jobCount": 15,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3136,7 +3137,7 @@
       "company": "ABL",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3144,7 +3145,7 @@
       "company": "ABOUT YOU SE & Co. KG",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3152,15 +3153,15 @@
       "company": "Abstrabit Technologies Pvt Ltd",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "accesa",
       "company": "Accesa",
       "status": "active",
-      "jobCount": 12,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 11,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3168,7 +3169,7 @@
       "company": "AccorCorpo",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3176,7 +3177,7 @@
       "company": "AccorHotel",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3184,15 +3185,15 @@
       "company": "Aceli Africa",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "Achieve1",
       "company": "Achieve",
       "status": "active",
-      "jobCount": 27,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 21,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3200,7 +3201,7 @@
       "company": "ACRELEC",
       "status": "active",
       "jobCount": 3,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3208,7 +3209,7 @@
       "company": "Activy",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3216,7 +3217,7 @@
       "company": "ADGA Group Consultants Inc",
       "status": "active",
       "jobCount": 14,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3224,7 +3225,7 @@
       "company": "Adgeco Group",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3232,7 +3233,7 @@
       "company": "AdGlobe",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3240,7 +3241,7 @@
       "company": "AditiStaffing",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3248,7 +3249,7 @@
       "company": "Adjective & Co.",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3256,7 +3257,7 @@
       "company": "Adker Recruit",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3264,7 +3265,7 @@
       "company": "Adler & Allan",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3272,7 +3273,7 @@
       "company": "Advantage Group",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3280,7 +3281,7 @@
       "company": "ADVENS",
       "status": "active",
       "jobCount": 43,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3288,7 +3289,7 @@
       "company": "AECOM",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3296,15 +3297,15 @@
       "company": "AeroVect",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AFCA",
       "company": "AFCA",
       "status": "active",
-      "jobCount": 22,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 19,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3312,7 +3313,7 @@
       "company": "AFRY",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3320,7 +3321,7 @@
       "company": "Agile IT",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3328,7 +3329,7 @@
       "company": "Agriaku",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3336,15 +3337,15 @@
       "company": "AG Technologies",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AHRCNYC1",
       "company": "AHRC NYC",
       "status": "active",
-      "jobCount": 72,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 70,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3352,15 +3353,15 @@
       "company": "AireSpring",
       "status": "active",
       "jobCount": 21,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AJBell1",
       "company": "AJ Bell",
       "status": "active",
-      "jobCount": 31,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 30,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3368,7 +3369,7 @@
       "company": "Ajua",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3376,15 +3377,15 @@
       "company": "akirolabs",
       "status": "active",
       "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "Akuo",
       "company": "Akuo",
       "status": "active",
-      "jobCount": 10,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 12,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3392,7 +3393,7 @@
       "company": "Aldelia",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3400,7 +3401,7 @@
       "company": "ALDI Stores",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3408,7 +3409,7 @@
       "company": "All Care Therapies",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3416,7 +3417,7 @@
       "company": "Allegro",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3424,7 +3425,7 @@
       "company": "Alliance Animal Health",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3432,7 +3433,7 @@
       "company": "Allye Energy",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3440,15 +3441,15 @@
       "company": "Alphabe Insight Inc",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AlphaMeadGroup",
       "company": "Alpha Mead Group",
       "status": "active",
-      "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 10,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3456,15 +3457,15 @@
       "company": "Alpha Technologies Inc USA",
       "status": "active",
       "jobCount": 73,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "ALTAREA",
       "company": "ALTAREA",
       "status": "active",
-      "jobCount": 38,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 37,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3472,15 +3473,15 @@
       "company": "ALTEN",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "ALTEREA",
       "company": "ALTEREA",
       "status": "active",
-      "jobCount": 59,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 60,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3488,7 +3489,7 @@
       "company": "act digital",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3496,7 +3497,7 @@
       "company": "ALTEX S.A.",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3504,7 +3505,7 @@
       "company": "Altisource",
       "status": "active",
       "jobCount": 76,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3512,7 +3513,7 @@
       "company": "AmaliTech",
       "status": "active",
       "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3520,7 +3521,7 @@
       "company": "Amara",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3528,7 +3529,7 @@
       "company": "American Iron and Metal",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3536,7 +3537,7 @@
       "company": "American Montessori Society",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3544,7 +3545,7 @@
       "company": "AMOL TECHNOLOGIES",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3552,15 +3553,15 @@
       "company": "Ample Insight Inc.",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AmrefHealthAfrica4",
       "company": "Amref Health Africa",
       "status": "active",
-      "jobCount": 18,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 14,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3568,7 +3569,7 @@
       "company": "Analysys Mason",
       "status": "active",
       "jobCount": 46,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3576,7 +3577,7 @@
       "company": "Anglo American / De Beers Group",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3584,7 +3585,7 @@
       "company": "Anne's Pantry",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3592,15 +3593,15 @@
       "company": "Anton Paar",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "ApexCleanEnergy",
       "company": "Apex Clean Energy",
       "status": "active",
-      "jobCount": 17,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 16,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3608,7 +3609,7 @@
       "company": "APF ENTREPRISES",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3616,15 +3617,15 @@
       "company": "APM Group",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "ApplaudoStudios",
       "company": "Applaudo Studios",
       "status": "active",
-      "jobCount": 36,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 37,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3632,7 +3633,7 @@
       "company": "Applus IDIADA",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3640,7 +3641,7 @@
       "company": "Arch Global Services (Philippines) Inc.",
       "status": "active",
       "jobCount": 34,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3648,15 +3649,15 @@
       "company": "Archirodon Group N.V",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "Ardentis1",
       "company": "Ardentis",
       "status": "active",
-      "jobCount": 40,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 41,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3664,7 +3665,7 @@
       "company": "Arista Networks",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3672,7 +3673,7 @@
       "company": "Artelia",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3680,7 +3681,7 @@
       "company": "Artemed SE",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3688,15 +3689,15 @@
       "company": "ArtmanStudio",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "Arvida",
       "company": "Arvida",
       "status": "active",
-      "jobCount": 62,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 63,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3704,7 +3705,7 @@
       "company": "Asbury Communities",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3712,7 +3713,7 @@
       "company": "Ashburn Consulting",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3720,31 +3721,31 @@
       "company": "ASI",
       "status": "active",
       "jobCount": 54,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "asos",
       "company": "ASOS",
       "status": "active",
-      "jobCount": 59,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 58,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "Aspect2",
       "company": "Aspect",
       "status": "active",
-      "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 9,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AspenSkiingCompany",
       "company": "Aspen Skiing Company",
       "status": "active",
-      "jobCount": 93,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 89,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3752,7 +3753,7 @@
       "company": "Assent",
       "status": "active",
       "jobCount": 15,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3760,7 +3761,7 @@
       "company": "ASSYSTEM",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3768,7 +3769,7 @@
       "company": "Astroscale U.S.",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3776,31 +3777,31 @@
       "company": "Astucemedia",
       "status": "active",
       "jobCount": 6,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AsureQuality",
       "company": "AsureQuality",
       "status": "active",
-      "jobCount": 7,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 9,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "atexis",
       "company": "ATEXIS",
       "status": "active",
-      "jobCount": 79,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 78,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "ATParchitekteningenieure",
       "company": "ATP architekten ingenieure",
       "status": "active",
-      "jobCount": 79,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 81,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3808,7 +3809,7 @@
       "company": "ATPCO",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3816,7 +3817,7 @@
       "company": "A.T.U Auto-Teile-Unger",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3824,7 +3825,7 @@
       "company": "AUDIENCEX",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3832,7 +3833,7 @@
       "company": "Audi Interaction GmbH",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3840,7 +3841,7 @@
       "company": "Augment CXM",
       "status": "active",
       "jobCount": 8,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3848,7 +3849,7 @@
       "company": "Augsburg University",
       "status": "active",
       "jobCount": 42,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3856,7 +3857,7 @@
       "company": "Aumovio",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3864,7 +3865,7 @@
       "company": "Aurora Dairies Management Pty Ltd",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3872,7 +3873,7 @@
       "company": "Austro Holding",
       "status": "active",
       "jobCount": 29,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3880,7 +3881,7 @@
       "company": "AUTENTI Sp. z o.o.",
       "status": "active",
       "jobCount": 9,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3888,7 +3889,7 @@
       "company": "AUTO1 Group",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3896,7 +3897,7 @@
       "company": "Avaloq",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3904,7 +3905,7 @@
       "company": "AVANCO GmbH",
       "status": "active",
       "jobCount": 11,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3912,7 +3913,7 @@
       "company": "Averna",
       "status": "active",
       "jobCount": 32,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3920,7 +3921,7 @@
       "company": "Avery Dennison",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3928,7 +3929,7 @@
       "company": "AVIV Group",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3936,15 +3937,15 @@
       "company": "AWP Safety",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
       "board": "AxelSpringerNewsMediaNational",
       "company": "Axel Springer News Media National",
       "status": "active",
-      "jobCount": 58,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 57,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3952,7 +3953,7 @@
       "company": "Axiado",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3960,7 +3961,7 @@
       "company": "Ayming",
       "status": "active",
       "jobCount": 92,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3968,7 +3969,7 @@
       "company": "baddpizza - Buffalo, NY Style Pizza & Wings",
       "status": "active",
       "jobCount": 5,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3976,7 +3977,7 @@
       "company": "Ballantynes",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3984,7 +3985,7 @@
       "company": "Baptist Rainbow Primary School",
       "status": "active",
       "jobCount": 1,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -3992,7 +3993,7 @@
       "company": "BarmeniaGothaer AG",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4000,7 +4001,7 @@
       "company": "Barrière",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4008,7 +4009,7 @@
       "company": "Bausch+Stroebel",
       "status": "active",
       "jobCount": 4,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4216,7 +4217,7 @@
       "company": "Bosch Group",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4239,8 +4240,8 @@
       "board": "CityFibre",
       "company": "CityFibre",
       "status": "active",
-      "jobCount": 13,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "jobCount": 10,
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4248,7 +4249,7 @@
       "company": "SmartRecruiters Inc",
       "status": "active",
       "jobCount": 2,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4256,7 +4257,7 @@
       "company": "Visa",
       "status": "empty",
       "jobCount": 0,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     },
     {
       "platform": "smartrecruiters",
@@ -4264,7 +4265,7 @@
       "company": "Western Digital",
       "status": "active",
       "jobCount": 100,
-      "lastFetchedAt": "2026-12-17T16:46:52.597Z"
+      "lastFetchedAt": "2026-12-18T16:25:44.338Z"
     }
   ]
 }
