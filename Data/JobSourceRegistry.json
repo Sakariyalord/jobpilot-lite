@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T19:49:56.828Z",
+  "updatedAt": "2026-12-22T17:33:55.250Z",
   "sourcePolicy": {
     "publicOnly": true,
     "noLoginOrAntiBotBypass": true,
@@ -2733,6 +2733,19 @@
     },
     {
       "platform": "smartrecruiters",
+      "board": "AbramsonLaborGroup",
+      "lastSeenURL": "https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990013560196",
+      "company": "Abramson Labor Group",
+      "jobCount": 96,
+      "validationURL": "https://api.smartrecruiters.com/v1/companies/AbramsonLaborGroup/postings?limit=1",
+      "status": "active",
+      "discoveredBy": "common_crawl",
+      "firstDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastValidatedAt": "2026-12-22T17:33:55.250Z"
+    },
+    {
+      "platform": "smartrecruiters",
       "board": "abstrabittechnologiespvtltd",
       "lastSeenURL": "https://jobs.smartrecruiters.com/abstrabittechnologiespvtltd/744000074466836-full-stack-engineer-0-to-2-years-remote-opportunity",
       "company": "Abstrabit Technologies Pvt Ltd",
@@ -2824,6 +2837,19 @@
     },
     {
       "platform": "smartrecruiters",
+      "board": "act-on",
+      "lastSeenURL": "https://jobs.smartrecruiters.com/act-on/744000098652205-consultant-e-confirme-e-integration-sap-successfactors-f-h-france",
+      "company": "ACT-ON",
+      "jobCount": 32,
+      "validationURL": "https://api.smartrecruiters.com/v1/companies/act-on/postings?limit=1",
+      "status": "active",
+      "discoveredBy": "common_crawl",
+      "firstDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastValidatedAt": "2026-12-22T17:33:55.250Z"
+    },
+    {
+      "platform": "smartrecruiters",
       "board": "Activy1",
       "lastSeenURL": "https://jobs.smartrecruiters.com/Activy1/744000075471936-junior-sales-specialist",
       "company": "Activy",
@@ -2834,6 +2860,19 @@
       "firstDiscoveredAt": "2026-06-22T15:32:52.852Z",
       "lastDiscoveredAt": "2026-06-22T15:32:52.852Z",
       "lastValidatedAt": "2026-06-22T15:32:52.852Z"
+    },
+    {
+      "platform": "smartrecruiters",
+      "board": "acumatica",
+      "lastSeenURL": "https://jobs.smartrecruiters.com/acumatica/744000126137579-customer-success-operations-manager",
+      "company": "Acumatica",
+      "jobCount": 22,
+      "validationURL": "https://api.smartrecruiters.com/v1/companies/acumatica/postings?limit=1",
+      "status": "active",
+      "discoveredBy": "common_crawl",
+      "firstDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastValidatedAt": "2026-12-22T17:33:55.250Z"
     },
     {
       "platform": "smartrecruiters",
@@ -2925,6 +2964,19 @@
       "firstDiscoveredAt": "2026-06-22T15:32:52.852Z",
       "lastDiscoveredAt": "2026-06-22T15:32:52.852Z",
       "lastValidatedAt": "2026-06-22T15:32:52.852Z"
+    },
+    {
+      "platform": "smartrecruiters",
+      "board": "advancedmedicalsolutions1",
+      "lastSeenURL": "https://jobs.smartrecruiters.com/advancedmedicalsolutions1/744000159168302-analytic-project-manager-project-janus-remote-",
+      "company": "Advanced Medical Solutions",
+      "jobCount": 18,
+      "validationURL": "https://api.smartrecruiters.com/v1/companies/advancedmedicalsolutions1/postings?limit=1",
+      "status": "active",
+      "discoveredBy": "common_crawl",
+      "firstDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastDiscoveredAt": "2026-12-22T17:33:55.250Z",
+      "lastValidatedAt": "2026-12-22T17:33:55.250Z"
     },
     {
       "platform": "smartrecruiters",
